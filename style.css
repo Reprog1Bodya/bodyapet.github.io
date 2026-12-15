@@ -1,0 +1,14 @@
+@font-face {
+  font-family: 'MyCustomFont';
+  src: url('fonts/MyFont.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+
+
+h1 {
+  color: blue;
+  font-family: 'MyCustomFont', sans-serif;
+}
